@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiny Desk Solutions | Criação de Sites, Automações e Web Apps</title>
+    <!-- Tailwind CSS para estilização moderna e clean -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0D2218',
+                        cardBg: '#132E21',
+                        accentLime: '#A3E635',
+                        accentGreen: '#2E7D52'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-darkBg text-gray-100 min-h-screen flex flex-col justify-between selection:bg-accentLime selection:text-darkBg">
+
+    <!-- Header / Logo -->
+    <header class="w-full py-6 px-4 flex justify-center items-center border-b border-white/10">
+        <div class="flex items-center gap-3">
+            <!-- Monograma Minimalista TDS -->
+            <div class="w-10 h-10 rounded-xl bg-accentLime/10 border border-accentLime/30 flex items-center justify-center text-accentLime font-bold text-lg tracking-wider">
+                TDS
+            </div>
+            <span class="text-xl font-bold tracking-tight text-white">Tiny Desk <span class="text-accentLime">Solutions</span></span>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="max-w-md w-full mx-auto px-4 py-8 flex-grow flex flex-col items-center">
+        
+        <!-- Perfil / Apresentação -->
+        <div class="text-center mb-8">
+            <h1 class="text-2xl font-bold mb-2">Transformamos ideias em <span class="text-accentLime">código e automação</span></h1>
+            <p class="text-gray-400 text-sm">Criação de sites profissionais, fluxos automatizados e aplicações web sob medida para o seu negócio.</p>
+        </div>
+
+        <!-- Botões de Ação Rápida (Estilo Linktree para Bio do Insta) -->
+        <div class="w-full flex flex-col gap-4 mb-10">
+            <a href="https://wa.me/SEUNUMEROQUI?text=Olá!%20Gostaria%20de%20um%20orçamento%20para%20meu%20projeto." target="_blank" class="w-full py-4 px-6 bg-accentLime text-darkBg font-bold rounded-xl text-center shadow-lg hover:bg-lime-400 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                💬 Falar no WhatsApp
+            </a>
+            <a href="#projetos" class="w-full py-4 px-6 bg-cardBg border border-accentGreen/40 text-white font-semibold rounded-xl text-center hover:bg-white/5 transition flex items-center justify-center gap-2">
+                🚀 Ver Meus Projetos Prontos
+            </a>
+        </div>
+
+        <!-- Seção de Projetos Prontos (Onde você insere os links reais) -->
+        <section id="projetos" class="w-full">
+            <h2 class="text-lg font-bold mb-4 border-l-4 border-accentLime pl-3">Trabalhos em Destaque</h2>
+            
+            <div class="flex flex-col gap-4">
+                <!-- Projeto 1 -->
+                <div class="bg-cardBg border border-white/5 p-4 rounded-xl hover:border-accentLime/40 transition">
+                    <span class="text-xs uppercase tracking-wider text-accentLime font-semibold">Criação de Site</span>
+                    <h3 class="font-bold text-base mt-1 text-white">Landing Page Moderna</h3>
+                    <p class="text-gray-400 text-xs mt-1 mb-3">Site institucional de alta conversão desenvolvido para negócios locais.</p>
+                    <a href="https://LINK-DO-SEU-PROJETO-1.com" target="_blank" class="inline-flex items-center text-xs font-semibold text-accentLime hover:underline">
+                        Acessar projeto →
+                    </a>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="bg-cardBg border border-white/5 p-4 rounded-xl hover:border-accentLime/40 transition">
+                    <span class="text-xs uppercase tracking-wider text-accentLime font-semibold">Automação</span>
+                    <h3 class="font-bold text-base mt-1 text-white">Bot de Atendimento Inteligente</h3>
+                    <p class="text-gray-400 text-xs mt-1 mb-3">Sistema automatizado de triagem e captação de leads via chat.</p>
+                    <a href="https://LINK-DO-SEU-PROJETO-2.com" target="_blank" class="inline-flex items-center text-xs font-semibold text-accentLime hover:underline">
+                        Acessar projeto →
+                    </a>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="bg-cardBg border border-white/5 p-4 rounded-xl hover:border-accentLime/40 transition">
+                    <span class="text-xs uppercase tracking-wider text-accentLime font-semibold">Aplicação Web</span>
+                    <h3 class="font-bold text-base mt-1 text-white">Dashboard de Gestão</h3>
+                    <p class="text-gray-400 text-xs mt-1 mb-3">Painel web interativo para controle de métricas e dados em tempo real.</p>
+                    <a href="https://LINK-DO-SEU-PROJETO-3.com" target="_blank" class="inline-flex items-center text-xs font-semibold text-accentLime hover:underline">
+                        Acessar projeto →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="w-full py-6 text-center text-xs text-gray-500 border-t border-white/5">
+        &copy; 2026 Tiny Desk Solutions. Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
