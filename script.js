@@ -77,7 +77,7 @@ const paginas = {
                 <div class="card">
                     <span class="card-tag">Web Design & Dev</span>
                     <h3>Criação de Sites e Landing Pages</h3>
-                    <p>Páginas rápidas, responsivas e otimizadas para converter visitantes do Instagram e Google em clientes.</p>
+                    <p>Páginas rápidas, responsivas (acessível em qualquer dispostivo) e otimizadas para converter visitantes do Instagram e Google em clientes.</p>
                 </div>
                 <div class="card">
                     <span class="card-tag">Eficiência</span>
