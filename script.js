@@ -2,9 +2,9 @@
 // 1. SEUS DADOS E PROJETOS (EDITE AQUI)
 // ==========================================
 const configuracoes = {
-    whatsapp: "5521999999999", // Coloque seu número com DDD (ex: 5521999999999)
+    whatsapp: "5521985281317", // Coloque seu número com DDD (ex: 5521999999999)
     instagram: "@tinydesksolutions",
-    email: "contato@tinydesksolutions.com"
+    email: "tinydesksolutions.sa@gmail.com"
 };
 
 const meusProjetos = [
