@@ -1,8 +1,5 @@
-// ==========================================
-// 1. SEUS DADOS E PROJETOS (EDITE AQUI)
-// ==========================================
 const configuracoes = {
-    whatsapp: "5521985281317", // Coloque seu número com DDD (ex: 5521999999999)
+    whatsapp: "5521985281317", // Número atualizado com DDD
     instagram: "@tinydesksolutions",
     email: "tinydesksolutions.sa@gmail.com"
 };
@@ -54,16 +51,41 @@ const paginas = {
         <div class="fade-in">
             <h2 class="section-title">Projetos em Destaque</h2>
             <div class="card-list">
-                ${meusProjetos.map(proj => `
-                    <article class="card">
-                        <span class="card-tag">${proj.categoria}</span>
-                        <h3>${proj.titulo}</h3>
-                        <p>${proj.descricao}</p>
-                        <a href="${proj.link}" target="_blank" class="card-link">
-                            Acessar projeto ao vivo →
-                        </a>
-                    </article>
-                `).join('')}
+                ${projetos.map(proj => {
+                    // Monta o elemento visual (vídeo ou imagem)
+                    let conteudoVisual = "";
+                    if (proj.tipoMidia === "video") {
+                        conteudoVisual = `
+                            <video controls class="projeto-midia">
+                                <source src="${proj.urlMidia}" type="video/mp4">
+                                Seu navegador não suporta vídeos.
+                            </video>
+                        `;
+                    } else {
+                        conteudoVisual = `
+                            <img src="${proj.urlMidia}" alt="${proj.titulo}" class="projeto-midia">
+                        `;
+                    }
+
+                    // Define o rodapé do card (link externo ou aviso de confidencialidade)
+                    let rodapeCard = proj.linkExterno 
+                        ? `<a href="${proj.linkExterno}" target="_blank" class="card-link">Acessar projeto ao vivo →</a>`
+                        : `<span class="badge-privado">🔒 Projeto Confidencial (Demonstração Visual)</span>`;
+
+                    return `
+                        <article class="card">
+                            <div class="midia-wrapper">
+                                ${conteudoVisual}
+                            </div>
+                            <div class="card-content" style="padding: 1.2rem;">
+                                <span class="card-tag">${proj.categoria}</span>
+                                <h3>${proj.titulo}</h3>
+                                <p>${proj.descricao}</p>
+                                ${rodapeCard}
+                            </div>
+                        </article>
+                    `;
+                }).join('')}
             </div>
         </div>
     `,
