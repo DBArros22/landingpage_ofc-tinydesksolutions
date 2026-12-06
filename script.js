@@ -7,22 +7,24 @@ const configuracoes = {
     email: "tinydesksolutions.sa@gmail.com"
 };
 
-const projetos = [
+const meusProjetos = [
     {
-        titulo: "Portal Institucional - Cliente X",
         categoria: "Criação de Site",
-        descricao: "Desenvolvimento de SPA com design limpo, foco em performance e conversão.",
-        tipoMidia: "video", // Pode ser 'video' ou 'imagem'
-        urlMidia: "assets/video-projeto-1.mp4", // Caminho do vídeo ou link do YouTube/Loom
-        linkExterno: "" // Deixe vazio se não puder expor o link público
+        titulo: "Landing Page Moderna",
+        descricao: "Site institucional de alta conversão desenvolvido para negócios locais e prestadores de serviço.",
+        link: "https://seu-projeto-1.github.io"
     },
     {
-        titulo: "Automação de Atendimento",
-        categoria: "Automação & Web",
-        descricao: "Sistema integrado para triagem de leads e otimização de fluxo de atendimento.",
-        tipoMidia: "imagem",
-        urlMidia: "assets/print-projeto-2.png", // Caminho da imagem de preview
-        linkExterno: ""
+        categoria: "Automação",
+        titulo: "Bot de Atendimento Inteligente",
+        descricao: "Fluxo automatizado de triagem, agendamento e captação de clientes via WhatsApp.",
+        link: "https://seu-projeto-2.github.io"
+    },
+    {
+        categoria: "Aplicação Web",
+        titulo: "Painel de Gestão Financeira",
+        descricao: "Sistema web interativo para controle de vendas, métricas e relatórios em tempo real.",
+        link: "https://seu-projeto-3.github.io"
     }
 ];
 
