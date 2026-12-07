@@ -25,7 +25,7 @@ const projetos = [
 ];
 
  
-// Páginas com templates separados 
+// 2. Páginas com templates separados 
 
 const paginas = {
     inicio: () => `
