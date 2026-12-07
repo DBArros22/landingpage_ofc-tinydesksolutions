@@ -24,9 +24,9 @@ const projetos = [
     }
 ];
 
-// ==========================================
-// 2. PÁGINAS DA SPA (TEMPLATES SEPARADOS)
-// ==========================================
+ 
+// Páginas com templates separados 
+
 const paginas = {
     inicio: () => `
         <div class="fade-in">
