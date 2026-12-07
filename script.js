@@ -8,7 +8,7 @@ const projetos = [
     {
         titulo: "Landing page (Cartão de visita) - Sania Modas",
         categoria: "Criação de Site",
-        descricao: "Desenvolvimento de SPA com design limpo, foco em performance e conversão.",
+        descricao: "Landing page, conhecido como cartão de visita apresentando os principais fortes e objetivos do seu comércio além de facilitar o início do contato com a busca do cliete.",
         tipoMidia: "video", // Pode ser 'video' ou 'imagem'
         urlMidia: "archive_midia/LPsaniamodas.mp4", // Caminho do vídeo ou link do YouTube/Loom
         linkExterno: "" // Deixe vazio se não puder expor o link público
