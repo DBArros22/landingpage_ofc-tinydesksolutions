@@ -13,6 +13,7 @@ const projetos = [
         urlMidia: "archive_midia/LPsaniamodas.mp4", // Caminho do vídeo ou link do YouTube/Loom
         linkExterno: "" // Deixe vazio se não puder expor o link público
     },
+    
     {
         titulo: "Automação de Atendimento",
         categoria: "Automação & Web",
