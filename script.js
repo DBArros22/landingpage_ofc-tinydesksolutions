@@ -19,7 +19,7 @@ const projetos = [
         categoria: "Automação & Web",
         descricao: "Este sistema foi desenvolvido para um comércio de autos onde vende-se peças e também fornece o serviço de mecânica para motos, o sistema desenvolvido faz o controle de estoque e gerenciamento de Ordem de Serviços, gerando o documento e controlando o estoque e mais importante ajudando na organização de levantamento de peças que entram e sai e na logística de trabalho além do rendimento da empresa !",
         tipoMidia: "imagem",
-        urlMidia: "archive_midia/dashboardmcmotos", // Caminho da imagem de preview
+        urlMidia: "archive_midia/dashboardmcmotos.png", // Caminho da imagem de preview
         linkExterno: ""
     }
 ];
