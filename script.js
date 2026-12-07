@@ -19,7 +19,7 @@ const projetos = [
         categoria: "Automação & Web",
         descricao: "Sistema integrado para triagem de leads e otimização de fluxo de atendimento.",
         tipoMidia: "imagem",
-        urlMidia: "archive_midia/print-projeto-2.png", // Caminho da imagem de preview
+        urlMidia: "archive_midia/dashboardmcmotos", // Caminho da imagem de preview
         linkExterno: ""
     }
 ];
