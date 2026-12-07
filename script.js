@@ -132,9 +132,9 @@ const paginas = {
     `
 };
 
-// ==========================================
-// 3. CONTROLE DE NAVEGAÇÃO SPA
-// ==========================================
+
+// 3. Controle de navegação em SPA
+
 function navegarPara(rota) {
     const app = document.getElementById('app');
     const renderizar = paginas[rota] || paginas.inicio;
